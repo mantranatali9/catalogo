@@ -20,3 +20,6 @@ En GitHub, seleccionar **Settings → Pages → Build and deployment → Source:
 Crear un Fine-grained personal access token limitado exclusivamente a este repositorio, con permiso **Contents: Read and write** y vencimiento. Ingresarlo directamente en Configuración → Catálogo online dentro de la app. La app protege el token mediante Android Keystore; no publicarlo ni compartirlo.
 
 El catálogo debe contener únicamente servicios habilitados para publicación. No se publican clientes, reservas, ventas ni otros datos privados.
+
+
+Última actualización de configuración: 30/11/2026. El sitio se publica mediante GitHub Actions.
