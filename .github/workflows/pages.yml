@@ -32,6 +32,8 @@ jobs:
         with:
           path: .
           name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Esperar a que GitHub registre el artefacto
+        run: sleep 15
       - name: Publicar
         id: deployment
         uses: actions/deploy-pages@v4
