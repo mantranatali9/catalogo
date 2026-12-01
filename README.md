@@ -23,3 +23,8 @@ El catálogo debe contener únicamente servicios habilitados para publicación. 
 
 
 Última actualización de configuración: 30/11/2026. El sitio se publica mediante GitHub Actions.
+
+
+## Mantenimiento del workflow
+
+- Se actualizaron checkout, configure-pages, upload-pages-artifact y deploy-pages a versiones compatibles con Node.js 24 para evitar avisos por el runtime obsoleto de Node.js 20.
